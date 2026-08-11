@@ -78,7 +78,7 @@ Andriod gradle vulnerability andriod version 17+
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/android-rat-17.git
+git clone https://github.com/sumitbolla7/android-rat-17.git
 ```
 
 Open the project in Android Studio.
